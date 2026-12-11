@@ -9,6 +9,9 @@ skills:
   - id: acli-ide-management
     path: skills/acli/ide-management/SKILL.md
 
+  - id: acli-ide-development
+    path: skills/acli/ide-development/SKILL.md
+
   - id: acli-application-management
     path: skills/acli/application-management/SKILL.md
 

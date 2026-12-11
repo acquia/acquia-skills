@@ -14,6 +14,7 @@ Agent Skills for [Acquia CLI](https://docs.acquia.com/acquia-cli/), [Pipelines C
 | `application-management` | List applications, link repos, check VCS status (ACE only) |
 | `environment-management` | List, create, delete, and mirror Cloud environments (ACE only) |
 | `ide-management` | Create, list, open, and manage Cloud IDEs (ACE only) |
+| `ide-development` | Work inside a Cloud IDE: Drush, the preview site, config export, and git (ACE only) |
 | `pull-push` | Sync code, database, and files between local and Cloud (ACE only) |
 | `remote-access` | SSH into environments, run Drush remotely, tail logs (ACE only) |
 | `ssh-key-management` | Add, list, and delete SSH keys |
