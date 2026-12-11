@@ -60,7 +60,7 @@ If this returns `400 Bad Request`, the application's `settings.php` probably doe
 
 ### A browser, or curl against the public URL
 
-Use the IDE share URL. It lets anyone who has it past the Acquia sign-in, so do not print or log it:
+Use the IDE share URL. It lets anyone who has it past the Acquia sign-in, so do not print, log, or commit it. If it leaks, `acli ide:share --regenerate` revokes it:
 
 ```bash
 SHARE=$(/ide/acli.sh ide:share | grep -oE 'https://[^ ]+')
@@ -103,7 +103,6 @@ diff -r <committed-config-dir> /tmp/cex
 
 - The project in the IDE can come from any repository. With the recommended setup it is a clone of the application's Cloud Platform git repository, which some teams build from a separate source repository as a deploy artifact. Signs include a detached HEAD, generated commit messages, and committed build output such as `vendor/`. Before committing, check `git remote -v` and the history, and work out where source changes belong.
 - Stage only the files you changed. Leave out anything the environment changed, such as file-mode flips.
-- Never commit or share the share URL. `acli ide:share --regenerate` revokes the old one.
 
 ---
 
