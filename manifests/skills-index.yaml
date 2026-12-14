@@ -19,6 +19,11 @@ skills:
     audience: user
     path: skills/acli/ide-management/SKILL.md
 
+  - id: acli-ide-development
+    product: acli
+    audience: user
+    path: skills/acli/ide-development/SKILL.md
+
   - id: acli-application-management
     product: acli
     audience: user

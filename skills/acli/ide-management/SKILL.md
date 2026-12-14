@@ -370,5 +370,6 @@ acli ssh-key:create 2>/dev/null
 
 ## Related Topics
 
+- **[IDE Development](../ide-development/SKILL.md)** — Work inside an IDE: Drush, the preview site, config, and git
 - **[SSH Key Management](../ssh-key-management/SKILL.md)** — Set up secure SSH access
 - **[Troubleshooting](../troubleshooting/SKILL.md)**

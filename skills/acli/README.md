@@ -10,6 +10,7 @@ Command-line skills for [Acquia CLI (acli)](https://github.com/acquia/cli).
 |-------|-------------|
 | [getting-started](getting-started/SKILL.md) | Install acli, authenticate, ACSF login, telemetry, cache management |
 | [ide-management](ide-management/SKILL.md) | Create, open, share, and manage Cloud IDEs (ACE only) |
+| [ide-development](ide-development/SKILL.md) | Work inside a Cloud IDE: Drush, the preview site, config export, and git (ACE only) |
 | [application-management](application-management/SKILL.md) | List/open apps, create projects, deploy, archive export, app:vcs:info (ACE only) |
 | [ssh-key-management](ssh-key-management/SKILL.md) | Create, upload, list, inspect, and delete SSH keys |
 | [environment-management](environment-management/SKILL.md) | Create/delete CDEs, mirror environments, crons, SSL certificates (ACE only) |
